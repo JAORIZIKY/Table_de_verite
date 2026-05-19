@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table de Verité</title>
+</head>
+<link rel="stylesheet" href="Static/style.css">
+
+<body>
+    <div id="container">
+        <form action="">
+            <div>
+                <h2>Progra<span><span id="anime">m</span>me qui affiche un table de vérité</span></h2>
+            </div>
+            <div>
+                <label for="nbreUnknown">Entrez le nombre des inconnus pour cette espression : </label>
+                <input type="number" id="nbreUnknown" value="3" min="1" max="10">
+            </div>
+            <div>
+                <label for="expression" id="Expression">Entrez votre expression : </label>
+                <input type="text" id="expression" value="">
+            </div>
+
+        </form>
+        <div id="bouton">
+            <button onclick="Affiche()" id="bt1">Afficher la table de vérité</button>
+            <button onclick="Calculate()" id="bt2">Calculer l'expression</button>
+            <button onclick="Change()">Arrière plan</button>
+        </div>
+
+    </div>
+    <div id="container2">
+        <table id="titre"></table>
+        <table id="tableau">
+            
+        </table>
+    </div>
+    <script src="Back_end/app.js"></script>
+</body>
+</html>
