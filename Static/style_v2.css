@@ -1,0 +1,57 @@
+
+#container2{
+    position: absolute;
+    width: 100%;
+    overflow: auto;
+    top: 50%;
+    color: #ff0000;
+    left: 0;
+    justify-content: left;
+    text-align: left;
+    height: 39%;
+    border-bottom: 4px solid rgb(110, 110, 110);
+}
+
+#tableau{
+    position: absolute;
+    overflow: auto;
+    z-index: -1;
+    width: 100%;
+    height: max-content;
+    margin-top: 0;
+    color: white;
+    padding: 0;
+}
+
+.container-bouton{
+    position: absolute;
+    width: 60%;
+    bottom: 0;
+    display: block;
+}
+
+.bouton{
+
+}
+
+table, tr, td, #titre{
+    overflow : auto;
+    text-align: center;
+    border: white solid 3px;
+    border-collapse: collapse;
+    font-size: 30px;
+}    
+
+#titre{
+    position: fixed;
+    width: 98.9%;
+    left: 0;
+    border: #000 3px solid;
+    background: white;
+    color: #000;
+    z-index: 4;
+}
+
+#titre tr td{
+    border: #000 3px solid;
+}
